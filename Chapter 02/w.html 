@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en-US">
+
+<head>
+    <meta charset="utf-8">
+    <title>wordStory.html</title>
+    <link rel="stylesheet" type = "text/css" href="wordStory.css"/>
+    //<script type="text/javascript" src = "wordStory.js"/>
+</head>
+
+<body>
+    <h1>word story</h1>
+</body>
+
+</html>
