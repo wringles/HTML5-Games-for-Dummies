@@ -4,13 +4,11 @@
 <head>
     <meta charset="utf-8">
     <title>input.html</title>
-    <script type="text/javascript">
-        function greet() {
-            var txtName = document.getElementById("txtName");
-            var userName = txtName.value;
-            alert("Hi, " + userName + "!");
-        } // end greet
-    </script>
+    <link rel = "stylesheet"
+          type = "text/css"
+          href = "form.css"/>
+    <script type = "text/javascript"
+            src = "greet.js"></script>
 </head>
 
 <body>
@@ -26,6 +24,7 @@
             </button>
         </fieldset>
     </form>
+    <div id = "output"></div>
 </body>
 
 </html>
